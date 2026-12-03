@@ -2,145 +2,181 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; color: #2c2c3a; max-width: 960px; margin: 0 auto; padding: 32px 24px; line-height: 1.6; }
-  h2 { font-size: 1.25rem; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin-top: 40px; }
-  h3 { font-size: 1rem; font-weight: 600; color: #2c2c3a; margin-bottom: 6px; }
-  p { margin: 0 0 12px; }
-  ul { padding-left: 20px; margin: 0 0 12px; }
-  ul li { margin-bottom: 6px; font-size: 0.92rem; }
-
-  .hero-banner { background: linear-gradient(135deg, #3d2b6b 0%, #6c3fa0 60%, #8b5bbf 100%); border-radius: 12px; padding: 36px 40px; color: #fff; margin-bottom: 36px; }
-  .hero-banner h1 { color: #fff; font-size: 2rem; font-weight: 700; margin: 0 0 10px; }
-  .hero-banner .tagline { color: rgba(255,255,255,0.85); font-size: 1.05rem; margin: 0 0 20px; }
-  .badge-row { display: flex; flex-wrap: wrap; gap: 10px; }
-  .badge { background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.3); color: #fff; border-radius: 20px; padding: 4px 14px; font-size: 0.8rem; font-weight: 500; }
-
-  .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 18px; margin: 24px 0; }
-  .feature-card { background: #f7f4fd; border-left: 4px solid #6c3fa0; border-radius: 0 8px 8px 0; padding: 18px 20px; }
-  .feature-card h3 { margin-top: 0; color: #3d2b6b; }
-  .feature-card p { margin: 0; font-size: 0.9rem; color: #5a5a7a; }
-
-  .screenshot { width: 100%; border-radius: 8px; border: 1px solid #ddd; margin: 16px 0; display: block; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
-
-  .steps ol { padding-left: 20px; }
-  .steps li { margin-bottom: 8px; font-size: 0.92rem; }
-
-  .note { background: #fff8e1; border-left: 4px solid #e6a817; border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 20px 0; font-size: 0.9rem; }
-  .note strong { color: #7a5500; }
-
-  .footer-links { margin-top: 40px; border-top: 2px solid #e8e3f7; padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 0.9rem; }
-  .footer-links a { color: #6c3fa0; text-decoration: none; font-weight: 500; }
-  .footer-links a:hover { text-decoration: underline; }
-</style>
 </head>
 <body>
 
-<div class="hero-banner">
-  <h1>App Access Control</h1>
-  <p class="tagline">Control exactly what each user can see and do in Odoo — without writing a single line of code.</p>
-  <div class="badge-row">
-    <span class="badge">Odoo 19.0</span>
-    <span class="badge">Community &amp; Enterprise</span>
-    <span class="badge">Free · LGPL-3</span>
-    <span class="badge">No Coding Required</span>
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan" style="color:#3d2b6b;">App Access Control</h2>
+    <h3 class="oe_slogan">Control exactly what each user can see and do in Odoo — without writing a single line of code.</h3>
+    <p class="oe_centeralign" style="margin-top:12px;">
+      <span style="background:#3d2b6b;color:#fff;border-radius:20px;padding:4px 14px;font-size:0.85rem;margin:4px;">Odoo 19.0</span>
+      <span style="background:#3d2b6b;color:#fff;border-radius:20px;padding:4px 14px;font-size:0.85rem;margin:4px;">Community &amp; Enterprise</span>
+      <span style="background:#3d2b6b;color:#fff;border-radius:20px;padding:4px 14px;font-size:0.85rem;margin:4px;">Free · LGPL-3</span>
+      <span style="background:#3d2b6b;color:#fff;border-radius:20px;padding:4px 14px;font-size:0.85rem;margin:4px;">No Coding Required</span>
+    </p>
   </div>
-</div>
+</section>
 
-<img src="screenshot_1_role_form.png" alt="Role configuration form" class="screenshot"/>
-
-<h2>What is App Access Control?</h2>
-<p>App Access Control lets you create <strong>Roles</strong> and assign them to your users. Each role controls what that user can see, what they can do, when they can log in, and from where. Everything is configured from a simple form — no developer needed.</p>
-<p>It works on top of Odoo's existing security — you are adding restrictions, not replacing anything.</p>
-
-<h2>Key Features</h2>
-
-<div class="feature-grid">
-  <div class="feature-card">
-    <h3>Hide Menus</h3>
-    <p>Show only the apps and menus relevant to each user. Hide everything else so they stay focused on their work.</p>
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_centeralign">
+      <img src="screenshot_1_role_form.png" alt="Role configuration form" style="max-width:100%;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+    </div>
   </div>
-  <div class="feature-card">
-    <h3>Control Fields</h3>
-    <p>Make fields invisible, read-only, or required for specific roles. Users only see what they need to see.</p>
+</section>
+
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan" style="color:#3d2b6b;">What is App Access Control?</h2>
+    <p class="oe_mt8">App Access Control lets you create <strong>Roles</strong> and assign them to your users. Each role controls what that user can see, what they can do, when they can log in, and from where. Everything is configured from a simple form — no developer needed.</p>
+    <p>It works on top of Odoo's existing security — you are adding restrictions, not replacing anything.</p>
   </div>
-  <div class="feature-card">
-    <h3>Hide Buttons &amp; Tabs</h3>
-    <p>Remove action buttons and form tabs that a role should not access. No technical setup needed — buttons are detected automatically.</p>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan" style="color:#3d2b6b;">Key Features</h2>
   </div>
-  <div class="feature-card">
-    <h3>Block Create / Edit / Delete</h3>
-    <p>Restrict what a user can do on any record — allow viewing but block creating new records, or block deletion entirely.</p>
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Hide Menus</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Show only the apps and menus relevant to each user. Hide everything else so they stay focused on their work.</p>
+      </div>
+    </div>
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Control Fields</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Make fields invisible, read-only, or required for specific roles. Users only see what they need to see.</p>
+      </div>
+    </div>
   </div>
-  <div class="feature-card">
-    <h3>Time-Based Access</h3>
-    <p>Allow users to log in only on specific days and within specific hours. Perfect for shift-based or office-hours-only access.</p>
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Hide Buttons &amp; Tabs</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Remove action buttons and form tabs that a role should not access. No technical setup needed — buttons are detected automatically.</p>
+      </div>
+    </div>
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Block Create / Edit / Delete</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Restrict what a user can do on any record — allow viewing but block creating new records, or block deletion entirely.</p>
+      </div>
+    </div>
   </div>
-  <div class="feature-card">
-    <h3>IP Restriction</h3>
-    <p>Limit access to your Odoo to specific office networks or IP addresses. Users outside those networks are blocked automatically.</p>
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Time-Based Access</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Allow users to log in only on specific days and within specific hours. Perfect for shift-based or office-hours-only access.</p>
+      </div>
+    </div>
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">IP Restriction</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Limit access to your Odoo to specific office networks or IP addresses. Users outside those networks are blocked automatically.</p>
+      </div>
+    </div>
   </div>
-  <div class="feature-card">
-    <h3>Strict Mode</h3>
-    <p>Enable Strict mode so that any user without a role assigned cannot access anything — a clean, secure baseline for new users.</p>
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Strict Mode</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Enable Strict mode so that any user without a role assigned cannot access anything — a clean, secure baseline for new users.</p>
+      </div>
+    </div>
+    <div class="oe_span6">
+      <div style="border-left:4px solid #6c3fa0;padding:14px 18px;background:#f7f4fd;border-radius:0 8px 8px 0;margin-bottom:16px;">
+        <h3 style="color:#3d2b6b;margin-top:0;">Multi-Company Support</h3>
+        <p style="margin:0;color:#5a5a7a;font-size:0.92rem;">Scope a role to one or more companies. The same user can have different restrictions depending on which company they are working in.</p>
+      </div>
+    </div>
   </div>
-  <div class="feature-card">
-    <h3>Multi-Company Support</h3>
-    <p>Scope a role to one or more companies. The same user can have different restrictions depending on which company they are working in.</p>
+</section>
+
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <h2 style="color:#3d2b6b;">Block Actions on Specific Records</h2>
+      <p>You can allow a user to view records but prevent them from creating new ones, editing existing ones, or deleting them — all controlled per role, per model.</p>
+      <ul>
+        <li>Sales staff can view invoices but cannot create or delete them.</li>
+        <li>Warehouse staff can receive goods but cannot edit purchase orders.</li>
+        <li>If a user has two roles and one blocks an action, the most restrictive setting always wins.</li>
+      </ul>
+      <p style="background:#fff8e1;border-left:4px solid #e6a817;padding:10px 14px;border-radius:0 6px 6px 0;font-size:0.9rem;">
+        <strong style="color:#7a5500;">Tip:</strong> Only block Create, Edit and Delete on a model. Blocking View (Read) can affect other parts of Odoo that depend on that data being readable.
+      </p>
+    </div>
+    <div class="oe_span6">
+      <img src="screenshot_2_model_perms.png" alt="Block Create / Edit / Delete per model" style="max-width:100%;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+    </div>
   </div>
-</div>
+</section>
 
-<img src="screenshot_2_model_perms.png" alt="Block Create / Edit / Delete per model" class="screenshot"/>
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <img src="screenshot_3_time_window.png" alt="Time window configuration" style="max-width:100%;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+    </div>
+    <div class="oe_span6">
+      <h2 style="color:#3d2b6b;">Control When Users Can Log In</h2>
+      <p>Set allowed days and hours for each role. Users who try to access Odoo outside their allowed window are shown a friendly "Access Restricted" page and can try again once their window opens.</p>
+      <ul>
+        <li>Select allowed days (e.g. Monday to Saturday only).</li>
+        <li>Set a time range (e.g. 9:00 AM to 6:00 PM).</li>
+        <li>Time is checked in the user's own timezone, not the server timezone.</li>
+        <li>Overnight windows are supported (e.g. 10:00 PM to 6:00 AM).</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<h2>Block Actions on Specific Records</h2>
-<p>You can allow a user to view records but prevent them from creating new ones, editing existing ones, or deleting them — all controlled per role, per model.</p>
-<ul>
-  <li>Example: Sales staff can view invoices but cannot create or delete them.</li>
-  <li>Example: Warehouse staff can receive goods but cannot edit purchase orders.</li>
-  <li>If a user has two roles and one blocks an action, the action stays blocked — the most restrictive setting always wins.</li>
-</ul>
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <h2 style="color:#3d2b6b;">Allow Access Only From Specific Locations</h2>
+      <p>Add the IP addresses or network ranges your users should be connecting from (e.g. your office network). Anyone connecting from a different location is blocked.</p>
+      <ul>
+        <li>Add individual IPs or entire network ranges.</li>
+        <li>A safety check prevents you from saving an IP restriction with an empty list — no accidental lockouts.</li>
+      </ul>
+    </div>
+    <div class="oe_span6">
+      <img src="screenshot_4_ip.png" alt="IP restriction configuration" style="max-width:100%;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+    </div>
+  </div>
+</section>
 
-<div class="note">
-  <strong>Tip:</strong> Only block Create, Edit and Delete on a model. Blocking View (Read) can affect other parts of Odoo that depend on that data being readable, such as smart button counts on related records.
-</div>
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span6">
+      <img src="screenshot_5_no_access.png" alt="Access restricted page" style="max-width:100%;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+    </div>
+    <div class="oe_span6">
+      <h2 style="color:#3d2b6b;">Clean Access Restricted Page</h2>
+      <p>When a user is blocked — no role assigned, outside their time window, or wrong location — they see a clear, friendly page explaining why access is restricted. They are never shown a raw error screen.</p>
+      <ul>
+        <li>Shows the user's name and the reason for the restriction.</li>
+        <li>Time and IP blocks include a <strong>Try Again</strong> button that re-checks automatically.</li>
+        <li>A <strong>Sign Out</strong> button is always available.</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<img src="screenshot_3_time_window.png" alt="Time window configuration" class="screenshot"/>
-
-<h2>Control When Users Can Log In</h2>
-<p>Set allowed days and hours for each role. Users who try to access Odoo outside their allowed window are shown a friendly "Access Restricted" page and can try again once their window opens.</p>
-<ul>
-  <li>Select allowed days (e.g. Monday to Saturday only).</li>
-  <li>Set a time range (e.g. 9:00 AM to 6:00 PM).</li>
-  <li>Time is checked in the user's own timezone, not the server timezone.</li>
-  <li>Overnight windows are supported (e.g. 10:00 PM to 6:00 AM).</li>
-</ul>
-
-<img src="screenshot_4_ip.png" alt="IP restriction configuration" class="screenshot"/>
-
-<h2>Allow Access Only From Specific Locations</h2>
-<p>Add the IP addresses or network ranges your users should be connecting from (e.g. your office network). Anyone connecting from a different location is blocked.</p>
-<ul>
-  <li>Add individual IPs or entire network ranges.</li>
-  <li>A safety check prevents you from saving an IP restriction with an empty list — no accidental lockouts.</li>
-</ul>
-
-<img src="screenshot_5_no_access.png" alt="Access restricted page" class="screenshot"/>
-
-<h2>Clean Access Restricted Page</h2>
-<p>When a user is blocked — no role assigned, outside their time window, or wrong location — they see a clear, friendly page explaining why access is restricted. They are never shown a raw error screen.</p>
-<ul>
-  <li>Shows the user's name and the reason for the restriction.</li>
-  <li>Time and IP blocks include a <strong>Try Again</strong> button that re-checks automatically.</li>
-  <li>A <strong>Sign Out</strong> button is always available.</li>
-</ul>
-
-<div class="note">
-  <strong>Documentation:</strong> After installation, please review the <strong>User Guide</strong> included in the <code>doc/user_guide.pdf</code> file of this module for complete setup and configuration instructions.
-</div>
-
-<div class="footer-links">
-  <a href="mailto:odoo@applified.in">odoo@applified.in</a>
-</div>
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <p class="oe_centeralign" style="background:#fff8e1;border-left:4px solid #e6a817;padding:12px 16px;border-radius:0 8px 8px 0;font-size:0.9rem;text-align:left;">
+      <strong style="color:#7a5500;">Documentation:</strong> After installation, please review the <strong>User Guide</strong> included in the <code>doc/user_guide.pdf</code> file of this module for complete setup and configuration instructions.
+    </p>
+    <p class="oe_centeralign" style="margin-top:20px;">
+      <a href="mailto:odoo@applified.in" style="color:#6c3fa0;font-weight:500;">odoo@applified.in</a>
+    </p>
+  </div>
+</section>
 
 </body>
 </html>
