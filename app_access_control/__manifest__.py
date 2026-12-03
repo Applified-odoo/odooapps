@@ -1,0 +1,30 @@
+{
+    'name': 'App Access Control',
+    'version': '19.0.1.0.0',
+    'summary': 'Role-based UI access control — hide menus, fields, buttons and tabs per user via the UI without writing code',
+    'category': 'Extra Tools',
+    'author': 'Applified Technology Solutions Pvt. Ltd.',
+    'website': 'https://applified.in',
+    'support': 'odoo@applified.in',
+    'license': 'LGPL-3',
+    'depends': ['base', 'mail'],
+    'data': [
+        'security/access_control_security.xml',
+        'security/ir.model.access.csv',
+        'data/role_weekday_data.xml',
+        'views/access_rights_management_view.xml',
+        'views/res_config_settings_view.xml',
+        'views/no_access_template.xml',
+    ],
+    'assets': {
+        'web.assets_backend': [
+            'app_access_control/static/src/js/no_access_redirect.js',
+        ],
+    },
+    'images': ['static/description/banner.png'],
+    'post_init_hook': 'post_init_hook',
+    'uninstall_hook': 'uninstall_hook',
+    'installable': True,
+    'application': True,
+    'auto_install': False,
+}

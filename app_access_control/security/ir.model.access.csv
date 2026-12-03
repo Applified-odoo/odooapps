@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_access_rights_management_admin,access.rights.management.admin,model_access_rights_management,app_access_control.group_access_control_admin,1,1,1,1
+access_hide_field_admin,hide.field.admin,model_hide_field,app_access_control.group_access_control_admin,1,1,1,1
+access_hide_view_nodes_admin,hide.view.nodes.admin,model_hide_view_nodes,app_access_control.group_access_control_admin,1,1,1,1
+access_store_model_nodes_admin,store.model.nodes.admin,model_store_model_nodes,app_access_control.group_access_control_admin,1,1,1,1
+access_menu_item_admin,menu.item.admin,model_menu_item,app_access_control.group_access_control_admin,1,1,1,1
+access_role_model_permission_admin,role.model.permission.admin,model_role_model_permission,app_access_control.group_access_control_admin,1,1,1,1
+access_role_weekday_admin,role.weekday.admin,model_role_weekday,app_access_control.group_access_control_admin,1,0,0,0
+access_role_allowed_ip_admin,role.allowed.ip.admin,model_role_allowed_ip,app_access_control.group_access_control_admin,1,1,1,1

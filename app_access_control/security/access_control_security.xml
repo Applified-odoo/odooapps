@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="group_access_control_admin" model="res.groups">
+            <field name="name">Access Control Administrator</field>
+        </record>
+
+        <!-- All Odoo Administrators (group_system) automatically get access to the Access Control module -->
+        <record id="base.group_system" model="res.groups">
+            <field name="implied_ids" eval="[Command.link(ref('app_access_control.group_access_control_admin'))]"/>
+        </record>
+    </data>
+</odoo>

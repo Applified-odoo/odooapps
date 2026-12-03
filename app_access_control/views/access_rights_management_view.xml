@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- ═══════════════════════════════════════════════════════════════
+             FORM VIEW
+        ════════════════════════════════════════════════════════════════ -->
+        <record id="view_access_rights_management_form" model="ir.ui.view">
+            <field name="name">access.rights.management.form</field>
+            <field name="model">access.rights.management</field>
+            <field name="group_ids" eval="[Command.link(ref('group_access_control_admin'))]"/>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="Role Name…"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group string="Assignment">
+                                <field name="user_ids"
+                                       widget="many2many_tags"
+                                       options="{'no_create': True}"
+                                       domain="[('share','=',False)]"/>
+                                <field name="company_ids"
+                                       widget="many2many_tags"
+                                       options="{'no_create': True}"/>
+                            </group>
+                            <group string="Status">
+                                <field name="active" widget="boolean_toggle"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <!-- ─── VISIBLE MENUS ─── -->
+                            <page string="Visible Menus" name="visible_menus">
+                                <p class="text-muted">
+                                    If any menus are listed here, assigned users see
+                                    <b>only</b> these menus (plus their parents).
+                                    Leave empty and use "Hidden Menus" instead to
+                                    hide individual items.
+                                </p>
+                                <field name="visible_menu_ids"
+                                       domain="[('effective_group_ids', 'in', add_groups_ids), ('menu_id.action', '!=', False)]">
+                                    <list editable="bottom">
+                                        <field name="name" string="Menu"/>
+                                        <field name="menu_id" readonly="1" optional="hide"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── HIDDEN MENUS ─── -->
+                            <page string="Hidden Menus" name="hidden_menus">
+                                <p class="text-muted">
+                                    Menus listed here are hidden for assigned users.
+                                    Ignored when Visible Menus are set.
+                                </p>
+                                <field name="hide_menu_ids">
+                                    <list editable="bottom">
+                                        <field name="name" string="Menu"/>
+                                        <field name="menu_id" readonly="1" optional="hide"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── ADD GROUPS ─── -->
+                            <page string="Add Groups" name="add_groups">
+                                <p class="text-muted">
+                                    These Odoo security groups are <b>granted</b> to
+                                    all users in this role when the role is saved.
+                                </p>
+                                <field name="add_groups_ids">
+                                    <list editable="bottom" default_order="full_name asc">
+                                        <field name="full_name" string="Group" readonly="1"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── REMOVE GROUPS ─── -->
+                            <page string="Remove Groups" name="remove_groups">
+                                <p class="text-muted">
+                                    These Odoo security groups are <b>revoked</b> from
+                                    all users in this role when the role is saved.
+                                </p>
+                                <field name="remove_groups_ids">
+                                    <list editable="bottom" default_order="full_name asc">
+                                        <field name="full_name" string="Group" readonly="1"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── HIDE FIELDS ─── -->
+                            <page string="Hide Fields" name="hide_fields">
+                                <p class="text-muted">
+                                    Configure per-field visibility, readonly, required,
+                                    or many2one lock rules for assigned users.
+                                </p>
+                                <field name="hide_field_ids">
+                                    <list editable="bottom">
+                                        <field name="model_id"
+                                               options="{'no_open': True, 'no_create': True, 'no_create_edit': True}"
+                                               required="1"/>
+                                        <field name="field_id"
+                                               widget="many2many_tags"
+                                               domain="[('model_id','=',model_id)]"
+                                               options="{'no_open': True, 'no_create': True}"/>
+                                        <field name="invisible"/>
+                                        <field name="readonly"/>
+                                        <field name="required"/>
+                                        <field name="external_link" string="Lock M2O"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── BUTTONS / TABS ─── -->
+                            <page string="Buttons / Tabs" name="buttons_tabs">
+                                <p class="text-muted">
+                                    Select a model and choose which buttons or notebook
+                                    tabs to hide for assigned users. Select the model
+                                    first — buttons and tabs are populated automatically.
+                                </p>
+                                <field name="hide_view_nodes_ids">
+                                    <list editable="bottom">
+                                        <field name="model_id"
+                                               options="{'no_open': True, 'no_create': True, 'no_create_edit': True}"/>
+                                        <field name="btn_store_model_nodes_ids"
+                                               widget="many2many_tags"
+                                               domain="[('model_id','=',model_id),('node_option','=','button')]"
+                                               options="{'no_create': True}"/>
+                                        <field name="page_store_model_nodes_ids"
+                                               widget="many2many_tags"
+                                               domain="[('model_id','=',model_id),('node_option','=','page')]"
+                                               options="{'no_create': True}"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── MODEL PERMISSIONS ─── -->
+                            <page string="Model Permissions" name="model_permissions">
+                                <p class="text-muted">
+                                    Restrict CRUD operations on specific models for users in this role,
+                                    even when their Odoo groups would normally allow them.
+                                    Models not listed here follow standard Odoo access rules.
+                                </p>
+                                <field name="accessible_model_ids" invisible="1"/>
+                                <field name="model_permission_ids">
+                                    <list editable="bottom">
+                                        <field name="model_id"
+                                               options="{'no_create': True, 'no_create_edit': True}"
+                                               domain="parent.add_groups_ids and [('id', 'in', parent.accessible_model_ids)] or []"/>
+                                        <field name="perm_read" string="Read"/>
+                                        <field name="perm_write" string="Write"/>
+                                        <field name="perm_create" string="Create"/>
+                                        <field name="perm_unlink" string="Delete"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <!-- ─── TIME WINDOW ─── -->
+                            <page string="Time Window" name="time_window">
+                                <p class="text-muted">
+                                    Restrict when users in this role can access Odoo.
+                                    Times are checked against each user's local timezone.
+                                    Already-logged-in sessions are not affected mid-session.
+                                </p>
+                                <group>
+                                    <field name="time_restriction" widget="boolean_toggle"/>
+                                </group>
+                                <group invisible="not time_restriction">
+                                    <group string="Allowed Days">
+                                        <field name="allowed_weekday_ids"
+                                               widget="many2many_tags"
+                                               options="{'no_create': True, 'no_create_edit': True}"/>
+                                    </group>
+                                    <group string="Allowed Hours (24h)">
+                                        <field name="time_from" widget="float_time"/>
+                                        <field name="time_to" widget="float_time"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <!-- ─── IP RESTRICTION ─── -->
+                            <page string="IP Restriction" name="ip_restriction_tab">
+                                <p class="text-muted">
+                                    Restrict which IP addresses or networks can authenticate users in this role.
+                                    Supports single IPs (e.g. 192.168.1.5) and CIDR ranges (e.g. 10.0.0.0/8).
+                                </p>
+                                <group>
+                                    <field name="ip_restriction" widget="boolean_toggle"/>
+                                </group>
+                                <field name="allowed_ip_ids" invisible="not ip_restriction">
+                                    <list editable="bottom">
+                                        <field name="ip_cidr" string="IP / CIDR" placeholder="e.g. 192.168.1.0/24"/>
+                                        <field name="description" placeholder="e.g. Office Network"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <!-- ═══════════════════════════════════════════════════════════════
+             LIST VIEW
+        ════════════════════════════════════════════════════════════════ -->
+        <record id="view_access_rights_management_list" model="ir.ui.view">
+            <field name="name">access.rights.management.list</field>
+            <field name="model">access.rights.management</field>
+            <field name="group_ids" eval="[Command.link(ref('group_access_control_admin'))]"/>
+            <field name="arch" type="xml">
+                <list decoration-muted="not active">
+                    <field name="name"/>
+                    <field name="user_ids" widget="many2many_tags" optional="show"/>
+                    <field name="company_ids" widget="many2many_tags" optional="hide"/>
+                    <field name="active" widget="boolean_toggle"/>
+                    <field name="create_uid" optional="hide"/>
+                    <field name="create_date" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- ═══════════════════════════════════════════════════════════════
+             SEARCH VIEW
+        ════════════════════════════════════════════════════════════════ -->
+        <record id="view_access_rights_management_search" model="ir.ui.view">
+            <field name="name">access.rights.management.search</field>
+            <field name="model">access.rights.management</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="name"/>
+                </search>
+            </field>
+        </record>
+
+        <!-- ═══════════════════════════════════════════════════════════════
+             ACTION + MENU
+        ════════════════════════════════════════════════════════════════ -->
+        <record id="action_access_rights_management" model="ir.actions.act_window">
+            <field name="name">Access Rights Management</field>
+            <field name="res_model">access.rights.management</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_active': 1}</field>
+        </record>
+
+        <!-- Under Settings app, visible only to the admin group -->
+        <menuitem
+            id="menu_access_rights_management"
+            name="Access Rights Management"
+            parent="base.menu_administration"
+            action="action_access_rights_management"
+            groups="app_access_control.group_access_control_admin"
+            sequence="20"/>
+
+    </data>
+</odoo>
