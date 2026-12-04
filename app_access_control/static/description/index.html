@@ -173,93 +173,93 @@
     <!-- ===== ALTERNATING DETAIL SECTIONS ===== -->
 
     <!-- ODD 1: Text Left · Image Right — Model Permissions -->
-    <div class="row g-4" style="margin: 48px 0 32px 0; align-items: flex-start;">
-      <div class="col-12 col-md-6">
-        <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
-          Block Actions on Specific Records
-        </h2>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
-          Allow a user to view records but prevent them from creating new ones, editing existing ones, or deleting them — all controlled per role, per model.
-        </p>
-        <ul style="padding-left: 20px; margin: 0 0 18px 0; color: #2c2c3a;">
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Sales staff can view invoices but cannot create or delete them.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Warehouse staff can receive goods but cannot edit purchase orders.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">If a user has two roles and one blocks an action, the action stays blocked — the most restrictive setting always wins.</li>
-        </ul>
-        <div style="background-color: #fff8e1; border: 1px solid #f4dc95; border-left: 4px solid #e6a817; border-radius: 8px; padding: 14px 18px; font-size: 14px; color: #5c4200; line-height: 1.6;">
-          <strong style="color: #7a5500;">Tip:</strong> Only block Create, Edit and Delete on a model. Blocking View (Read) can affect other parts of Odoo that depend on that data being readable, such as smart button counts on related records.
+    <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 24px 28px; margin: 32px 0;">
+      <div class="row g-4" style="align-items: flex-start;">
+        <div class="col-12 col-md-6">
+          <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
+            Block Actions on Specific Records
+          </h2>
+          <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
+            Allow a user to view records but prevent them from creating new ones, editing existing ones, or deleting them — all controlled per role, per model.
+          </p>
+          <ul style="padding-left: 20px; margin: 0 0 18px 0; color: #2c2c3a;">
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Sales staff can view invoices but cannot create or delete them.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Warehouse staff can receive goods but cannot edit purchase orders.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">If a user has two roles and one blocks an action, the action stays blocked — the most restrictive setting always wins.</li>
+          </ul>
+          <div style="background-color: #fff8e1; border: 1px solid #f4dc95; border-left: 4px solid #e6a817; border-radius: 8px; padding: 14px 18px; font-size: 14px; color: #5c4200; line-height: 1.6;">
+            <strong style="color: #7a5500;">Tip:</strong> Only block Create, Edit and Delete on a model. Blocking View (Read) can affect other parts of Odoo that depend on that data being readable, such as smart button counts on related records.
+          </div>
         </div>
-      </div>
-      <div class="col-12 col-md-6">
-        <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 14px;">
+        <div class="col-12 col-md-6">
           <img src="screenshot_2_model_perms.png" alt="Block Create / Edit / Delete per model" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
         </div>
       </div>
     </div>
 
     <!-- EVEN 2: Image Left · Text Right — Time Window -->
-    <div class="row g-4" style="margin: 48px 0 32px 0; align-items: flex-start;">
-      <div class="col-12 col-md-6">
-        <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 14px;">
+    <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 24px 28px; margin: 32px 0;">
+      <div class="row g-4" style="align-items: flex-start;">
+        <div class="col-12 col-md-6">
           <img src="screenshot_3_time_window.png" alt="Time window configuration" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
         </div>
-      </div>
-      <div class="col-12 col-md-6">
-        <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
-          Control When Users Can Log In
-        </h2>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
-          Set allowed days and hours for each role. Users who try to access Odoo outside their allowed window see a friendly "Access Restricted" page and can try again once their window opens.
-        </p>
-        <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Select allowed days (e.g. Monday to Saturday only).</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Set a time range (e.g. 9:00 AM to 6:00 PM).</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Time is checked in the user's own timezone, not the server timezone.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Overnight windows are supported (e.g. 10:00 PM to 6:00 AM).</li>
-        </ul>
+        <div class="col-12 col-md-6">
+          <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
+            Control When Users Can Log In
+          </h2>
+          <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
+            Set allowed days and hours for each role. Users who try to access Odoo outside their allowed window see a friendly "Access Restricted" page and can try again once their window opens.
+          </p>
+          <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Select allowed days (e.g. Monday to Saturday only).</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Set a time range (e.g. 9:00 AM to 6:00 PM).</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Time is checked in the user's own timezone, not the server timezone.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Overnight windows are supported (e.g. 10:00 PM to 6:00 AM).</li>
+          </ul>
+        </div>
       </div>
     </div>
 
     <!-- ODD 3: Text Left · Image Right — IP Restriction -->
-    <div class="row g-4" style="margin: 48px 0 32px 0; align-items: flex-start;">
-      <div class="col-12 col-md-6">
-        <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
-          Allow Access Only From Specific Locations
-        </h2>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
-          Add the IP addresses or network ranges your users should be connecting from (e.g. your office network). Anyone connecting from a different location is blocked automatically.
-        </p>
-        <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Add individual IPs or entire CIDR network ranges.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">A safety check prevents you from saving an IP restriction with an empty list — no accidental lockouts.</li>
-        </ul>
-      </div>
-      <div class="col-12 col-md-6">
-        <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 14px;">
+    <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 24px 28px; margin: 32px 0;">
+      <div class="row g-4" style="align-items: flex-start;">
+        <div class="col-12 col-md-6">
+          <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
+            Allow Access Only From Specific Locations
+          </h2>
+          <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
+            Add the IP addresses or network ranges your users should be connecting from (e.g. your office network). Anyone connecting from a different location is blocked automatically.
+          </p>
+          <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Add individual IPs or entire CIDR network ranges.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">A safety check prevents you from saving an IP restriction with an empty list — no accidental lockouts.</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6">
           <img src="screenshot_4_ip.png" alt="IP restriction configuration" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
         </div>
       </div>
     </div>
 
     <!-- EVEN 4: Image Left · Text Right — Access Restricted Page -->
-    <div class="row g-4" style="margin: 48px 0 32px 0; align-items: flex-start;">
-      <div class="col-12 col-md-6">
-        <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 14px;">
+    <div style="background-color: #f8f6fc; border: 1px solid #e2dcf2; border-radius: 12px; padding: 24px 28px; margin: 32px 0;">
+      <div class="row g-4" style="align-items: flex-start;">
+        <div class="col-12 col-md-6">
           <img src="screenshot_5_no_access.png" alt="Access restricted page" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
         </div>
-      </div>
-      <div class="col-12 col-md-6">
-        <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
-          Clean Access Restricted Page
-        </h2>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
-          When a user is blocked — no role assigned, outside their time window, or wrong location — they see a clear, friendly page explaining why access is restricted. They are never shown a raw error screen.
-        </p>
-        <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Shows the user's name and the reason for the restriction.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Time and IP blocks include a <strong>Try Again</strong> button that re-checks automatically.</li>
-          <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">A <strong>Sign Out</strong> button is always available.</li>
-        </ul>
+        <div class="col-12 col-md-6">
+          <h2 style="font-size: 20px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 8px; margin: 0 0 14px 0;">
+            Clean Access Restricted Page
+          </h2>
+          <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65;">
+            When a user is blocked — no role assigned, outside their time window, or wrong location — they see a clear, friendly page explaining why access is restricted. They are never shown a raw error screen.
+          </p>
+          <ul style="padding-left: 20px; margin: 0; color: #2c2c3a;">
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Shows the user's name and the reason for the restriction.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">Time and IP blocks include a <strong>Try Again</strong> button that re-checks automatically.</li>
+            <li style="margin-bottom: 8px; font-size: 14px; line-height: 1.6;">A <strong>Sign Out</strong> button is always available.</li>
+          </ul>
+        </div>
       </div>
     </div>
 
