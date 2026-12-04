@@ -5,18 +5,18 @@
 <div style="max-width:960px;margin:0 auto;padding:32px 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#2c2c3a;line-height:1.6;">
 
 <!-- HERO -->
-<div style="background:linear-gradient(135deg,#3d2b6b 0%,#6c3fa0 60%,#8b5bbf 100%);border-radius:12px;padding:36px 40px;color:#fff;margin-bottom:36px;">
+<div style="background-color:#3d2b6b;border-radius:12px;padding:36px 40px;color:#fff;margin-bottom:36px;">
   <h1 style="color:#fff;font-size:2rem;font-weight:700;margin:0 0 10px;">App Access Control</h1>
-  <p style="color:rgba(255,255,255,0.85);font-size:1.05rem;margin:0 0 20px;">Control exactly what each user can see and do in Odoo — without writing a single line of code.</p>
+  <p style="color:#e8d8ff;font-size:1.05rem;margin:0 0 20px;">Control exactly what each user can see and do in Odoo — without writing a single line of code.</p>
   <div style="display:flex;flex-wrap:wrap;gap:10px;">
-    <span style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Odoo 19.0</span>
-    <span style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Community &amp; Enterprise</span>
-    <span style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Free · LGPL-3</span>
-    <span style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">No Coding Required</span>
+    <span style="background-color:#5a3390;border:1px solid rgba(255,255,255,0.5);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Odoo 19.0</span>
+    <span style="background-color:#5a3390;border:1px solid rgba(255,255,255,0.5);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Community &amp; Enterprise</span>
+    <span style="background-color:#5a3390;border:1px solid rgba(255,255,255,0.5);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">Free · LGPL-3</span>
+    <span style="background-color:#5a3390;border:1px solid rgba(255,255,255,0.5);color:#fff;border-radius:20px;padding:4px 14px;font-size:0.8rem;font-weight:500;">No Coding Required</span>
   </div>
 </div>
 
-<img src="screenshot_1_role_form.png" alt="Role configuration form" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+<img src="screenshot_1_role_form.png" alt="Role configuration form" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;"/>
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">What is App Access Control?</h2>
 <p>App Access Control lets you create <strong>Roles</strong> and assign them to your users. Each role controls what that user can see, what they can do, when they can log in, and from where. Everything is configured from a simple form — no developer needed.</p>
@@ -24,42 +24,58 @@
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">Key Features</h2>
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:18px;margin:24px 0;">
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Hide Menus</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Show only the apps and menus relevant to each user. Hide everything else so they stay focused on their work.</p>
+<div class="row g-3" style="margin:24px 0;">
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Hide Menus</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Show only the apps and menus relevant to each user. Hide everything else so they stay focused on their work.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Control Fields</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Make fields invisible, read-only, or required for specific roles. Users only see what they need to see.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Control Fields</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Make fields invisible, read-only, or required for specific roles. Users only see what they need to see.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Hide Buttons &amp; Tabs</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Remove action buttons and form tabs that a role should not access. No technical setup needed — buttons are detected automatically.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Hide Buttons &amp; Tabs</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Remove action buttons and form tabs that a role should not access. No technical setup needed — buttons are detected automatically.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Block Create / Edit / Delete</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Restrict what a user can do on any record — allow viewing but block creating new records, or block deletion entirely.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Block Create / Edit / Delete</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Restrict what a user can do on any record — allow viewing but block creating new records, or block deletion entirely.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Time-Based Access</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Allow users to log in only on specific days and within specific hours. Perfect for shift-based or office-hours-only access.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Time-Based Access</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Allow users to log in only on specific days and within specific hours. Perfect for shift-based or office-hours-only access.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">IP Restriction</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Limit access to your Odoo to specific office networks or IP addresses. Users outside those networks are blocked automatically.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">IP Restriction</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Limit access to your Odoo to specific office networks or IP addresses. Users outside those networks are blocked automatically.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Strict Mode</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Enable Strict mode so that any user without a role assigned cannot access anything — a clean, secure baseline for new users.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Strict Mode</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Enable Strict mode so that any user without a role assigned cannot access anything — a clean, secure baseline for new users.</p>
+    </div>
   </div>
-  <div style="background:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;">
-    <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Multi-Company Support</h3>
-    <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Scope a role to one or more companies. The same user can have different restrictions depending on which company they are working in.</p>
+  <div class="col-md-6">
+    <div style="background-color:#f7f4fd;border-left:4px solid #6c3fa0;border-radius:0 8px 8px 0;padding:18px 20px;height:100%;">
+      <h3 style="margin-top:0;color:#3d2b6b;font-size:1rem;font-weight:600;margin-bottom:6px;">Multi-Company Support</h3>
+      <p style="margin:0;font-size:0.9rem;color:#5a5a7a;">Scope a role to one or more companies. The same user can have different restrictions depending on which company they are working in.</p>
+    </div>
   </div>
 </div>
 
-<img src="screenshot_2_model_perms.png" alt="Block Create / Edit / Delete per model" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+<img src="screenshot_2_model_perms.png" alt="Block Create / Edit / Delete per model" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;"/>
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">Block Actions on Specific Records</h2>
 <p>You can allow a user to view records but prevent them from creating new ones, editing existing ones, or deleting them — all controlled per role, per model.</p>
@@ -69,11 +85,11 @@
   <li style="margin-bottom:6px;font-size:0.92rem;">If a user has two roles and one blocks an action, the action stays blocked — the most restrictive setting always wins.</li>
 </ul>
 
-<div style="background:#fff8e1;border-left:4px solid #e6a817;border-radius:0 8px 8px 0;padding:12px 16px;margin:20px 0;font-size:0.9rem;">
+<div style="background-color:#fff8e1;border-left:4px solid #e6a817;border-radius:0 8px 8px 0;padding:12px 16px;margin:20px 0;font-size:0.9rem;">
   <strong style="color:#7a5500;">Tip:</strong> Only block Create, Edit and Delete on a model. Blocking View (Read) can affect other parts of Odoo that depend on that data being readable, such as smart button counts on related records.
 </div>
 
-<img src="screenshot_3_time_window.png" alt="Time window configuration" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+<img src="screenshot_3_time_window.png" alt="Time window configuration" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;"/>
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">Control When Users Can Log In</h2>
 <p>Set allowed days and hours for each role. Users who try to access Odoo outside their allowed window are shown a friendly "Access Restricted" page and can try again once their window opens.</p>
@@ -84,7 +100,7 @@
   <li style="margin-bottom:6px;font-size:0.92rem;">Overnight windows are supported (e.g. 10:00 PM to 6:00 AM).</li>
 </ul>
 
-<img src="screenshot_4_ip.png" alt="IP restriction configuration" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+<img src="screenshot_4_ip.png" alt="IP restriction configuration" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;"/>
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">Allow Access Only From Specific Locations</h2>
 <p>Add the IP addresses or network ranges your users should be connecting from (e.g. your office network). Anyone connecting from a different location is blocked.</p>
@@ -93,7 +109,7 @@
   <li style="margin-bottom:6px;font-size:0.92rem;">A safety check prevents you from saving an IP restriction with an empty list — no accidental lockouts.</li>
 </ul>
 
-<img src="screenshot_5_no_access.png" alt="Access restricted page" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;box-shadow:0 2px 12px rgba(0,0,0,0.08);"/>
+<img src="screenshot_5_no_access.png" alt="Access restricted page" style="width:100%;border-radius:8px;border:1px solid #ddd;margin:16px 0;display:block;"/>
 
 <h2 style="font-size:1.25rem;font-weight:700;color:#3d2b6b;border-bottom:2px solid #e8e3f7;padding-bottom:8px;margin-top:40px;">Clean Access Restricted Page</h2>
 <p>When a user is blocked — no role assigned, outside their time window, or wrong location — they see a clear, friendly page explaining why access is restricted. They are never shown a raw error screen.</p>
@@ -103,7 +119,7 @@
   <li style="margin-bottom:6px;font-size:0.92rem;">A <strong>Sign Out</strong> button is always available.</li>
 </ul>
 
-<div style="background:#fff8e1;border-left:4px solid #e6a817;border-radius:0 8px 8px 0;padding:12px 16px;margin:20px 0;font-size:0.9rem;">
+<div style="background-color:#fff8e1;border-left:4px solid #e6a817;border-radius:0 8px 8px 0;padding:12px 16px;margin:20px 0;font-size:0.9rem;">
   <strong style="color:#7a5500;">Documentation:</strong> After installation, please review the <strong>User Guide</strong> included in the <code>doc/user_guide.pdf</code> file of this module for complete setup and configuration instructions.
 </div>
 
