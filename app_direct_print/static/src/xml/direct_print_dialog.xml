@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="app_direct_print.AskPrintDialog">
+        <Dialog title="'Print Options'" size="'md'">
+            <p class="text-muted mb-3">
+                Choose how you would like to open <strong class="text-body" t-esc="props.reportTitle"/>:
+            </p>
+            <div class="o_dp_option_list">
+                <button type="button" class="o_dp_option_card o_dp_popup" t-on-click="() => props.onSelect('popup')">
+                    <span class="o_dp_icon"><i class="fa fa-print"/></span>
+                    <span class="o_dp_text">
+                        <span class="o_dp_title">Print Popup</span>
+                        <span class="o_dp_desc">Open your browser's printer selection dialog</span>
+                    </span>
+                    <i class="fa fa-chevron-right o_dp_arrow"/>
+                </button>
+
+                <button type="button" class="o_dp_option_card o_dp_tab" t-on-click="() => props.onSelect('tab')">
+                    <span class="o_dp_icon"><i class="fa fa-external-link"/></span>
+                    <span class="o_dp_text">
+                        <span class="o_dp_title">Open in New Tab</span>
+                        <span class="o_dp_desc">Preview the PDF directly in a new browser tab</span>
+                    </span>
+                    <i class="fa fa-chevron-right o_dp_arrow"/>
+                </button>
+
+                <button type="button" class="o_dp_option_card o_dp_download" t-on-click="() => props.onSelect('download')">
+                    <span class="o_dp_icon"><i class="fa fa-download"/></span>
+                    <span class="o_dp_text">
+                        <span class="o_dp_title">Download PDF</span>
+                        <span class="o_dp_desc">Save the PDF file to your computer</span>
+                    </span>
+                    <i class="fa fa-chevron-right o_dp_arrow"/>
+                </button>
+            </div>
+            <t t-set-slot="footer">
+                <button type="button" class="btn btn-secondary" t-on-click="props.close">
+                    Cancel
+                </button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

@@ -1,0 +1,82 @@
+.o_dp_option_list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.o_dp_option_card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 12px 14px;
+    text-align: left;
+    background: #ffffff;
+    border: 1px solid #d8c7d4;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover,
+    &:focus-visible {
+        border-color: #714b67;
+        background-color: #faf8fa;
+        box-shadow: 0 2px 8px rgba(113, 75, 103, 0.12);
+    }
+
+    .o_dp_icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        font-size: 17px;
+        flex-shrink: 0;
+    }
+
+    &.o_dp_popup {
+        background-color: #fcfafc;
+
+        .o_dp_icon {
+            background: #714b67;
+            color: #ffffff;
+        }
+    }
+
+    &.o_dp_tab .o_dp_icon {
+        background: #e0f2fe;
+        color: #0284c7;
+    }
+
+    &.o_dp_download .o_dp_icon {
+        background: #dcfce7;
+        color: #16a34a;
+    }
+
+    .o_dp_text {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .o_dp_title {
+        font-weight: 600;
+        font-size: 14px;
+        color: #212529;
+        line-height: 1.3;
+    }
+
+    .o_dp_desc {
+        font-size: 12px;
+        color: #6c757d;
+        margin-top: 2px;
+    }
+
+    .o_dp_arrow {
+        color: #adb5bd;
+        font-size: 12px;
+    }
+}

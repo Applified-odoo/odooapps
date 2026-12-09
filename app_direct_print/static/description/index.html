@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Direct Print (Browser Popup) - Odoo 19.0</title>
+<style>
+  /* Local preview only — App Store strips <style> and uses Bootstrap 5 */
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; color: #2c2c3a; margin: 0; padding: 0; background-color: #ffffff; }
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 40px; }
+  .row { display: flex; flex-wrap: wrap; margin-left: -12px; margin-right: -12px; }
+  .col-12 { width: 100%; padding-left: 12px; padding-right: 12px; }
+  .mb-3 { margin-bottom: 16px; }
+  .h-100 { height: 100%; }
+  .img-fluid { max-width: 100%; height: auto; }
+  .d-inline-block { display: inline-block; }
+  .d-block { display: block; }
+  .w-100 { width: 100%; }
+  @media (min-width: 768px) {
+    .col-md-4 { width: 33.3333%; padding-left: 12px; padding-right: 12px; }
+    .col-md-6 { width: 50%; padding-left: 12px; padding-right: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div style="background-color: #3d2b6b; padding: 60px 24px;">
+  <div class="container" style="text-align: center;">
+    <div style="margin-bottom: 16px;">
+      <span class="d-inline-block" style="display: inline-block; background-color: #543c8a; border: 1px solid #7d64b8; color: #e9e0ff; border-radius: 20px; padding: 4px 14px; font-size: 11px; font-weight: 700; letter-spacing: 0.8px;">BROWSER PRINTING FOR ODOO</span>
+    </div>
+    <h1 style="color: #ffffff; font-size: 36px; font-weight: 700; margin: 0 0 14px 0; line-height: 1.2;">Direct Print (Browser Popup)</h1>
+    <p style="color: #e4dcf7; font-size: 17px; margin: 0 auto 28px auto; line-height: 1.55; max-width: 620px;">
+      Print Quotations, Invoices, and Delivery Slips directly from your browser — zero external software, zero drivers, and zero IoT Box required.
+    </p>
+    <div>
+      <span class="d-inline-block" style="display: inline-block; background-color: #543c8a; border: 1px solid #7d64b8; color: #ffffff; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-weight: 600; margin: 4px 6px;">Odoo 19.0</span>
+      <span class="d-inline-block" style="display: inline-block; background-color: #543c8a; border: 1px solid #7d64b8; color: #ffffff; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-weight: 600; margin: 4px 6px;">Community &amp; Enterprise</span>
+      <span class="d-inline-block" style="display: inline-block; background-color: #543c8a; border: 1px solid #7d64b8; color: #ffffff; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-weight: 600; margin: 4px 6px;">Free · LGPL-3</span>
+      <span class="d-inline-block" style="display: inline-block; background-color: #543c8a; border: 1px solid #7d64b8; color: #ffffff; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-weight: 600; margin: 4px 6px;">Zero External Tools</span>
+    </div>
+  </div>
+</div>
+
+<!-- HERO SCREENSHOT -->
+<div style="background-color: #ffffff; padding: 40px 24px;">
+  <div class="container">
+    <img src="screenshot_2_ask_dialog.png" alt="Print Options Modal" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 10px; border: 1px solid #d9d2ec; display: block;"/>
+    <p style="margin: 12px 0 0 0; font-size: 13px; color: #5f5a78; text-align: center;">
+      Clean Print Options modal — choose between Browser Print Popup, Open in New Tab, or Download PDF in one click.
+    </p>
+  </div>
+</div>
+
+<!-- OVERVIEW + 3 PILLARS -->
+<div style="background-color: #ffffff; padding: 48px 24px 40px; border-top: 1px solid #edeaf7;">
+  <div class="container">
+    <h2 style="font-size: 24px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 10px; margin: 0 0 16px 0;">
+      What is Direct Print?
+    </h2>
+    <p style="margin: 0 0 12px 0; font-size: 15px; color: #2c2c3a; line-height: 1.65; max-width: 820px;">
+      By default, Odoo forces every PDF report to download to your computer. <strong>Direct Print</strong> lets you open the browser's native printer selection dialog, preview PDFs in a new tab, or ask every time — without installing QZ Tray, PrintNode, or any third-party agent.
+    </p>
+    <div class="row" style="margin-top: 28px;">
+      <div class="col-12 col-md-4 mb-3">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #e5ddf7; border-top: 3px solid #6c3fa0; border-radius: 8px; padding: 18px 20px;">
+          <div style="font-size: 12px; font-weight: 700; color: #6c3fa0; letter-spacing: 0.6px; margin-bottom: 8px;">4 PRINTING MODES</div>
+          <p style="margin: 0; font-size: 14px; color: #4a4a68; line-height: 1.6;">Switch seamlessly between <strong>Print Popup</strong>, <strong>Open in New Tab</strong>, <strong>Ask Every Time</strong>, and <strong>Download PDF</strong>.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 mb-3">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #e5ddf7; border-top: 3px solid #6c3fa0; border-radius: 8px; padding: 18px 20px;">
+          <div style="font-size: 12px; font-weight: 700; color: #6c3fa0; letter-spacing: 0.6px; margin-bottom: 8px;">MULTI-COMPANY &amp; GRANULAR</div>
+          <p style="margin: 0; font-size: 14px; color: #4a4a68; line-height: 1.6;">Set defaults per company, override specific reports (Invoices, Delivery Slips), or configure per user.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 mb-3">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #e5ddf7; border-top: 3px solid #6c3fa0; border-radius: 8px; padding: 18px 20px;">
+          <div style="font-size: 12px; font-weight: 700; color: #6c3fa0; letter-spacing: 0.6px; margin-bottom: 8px;">ROLE-BASED SECURITY</div>
+          <p style="margin: 0; font-size: 14px; color: #4a4a68; line-height: 1.6;">Restricted to Administrators and <strong>Direct Print Manager</strong> users so staff cannot alter print rules.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SETTINGS & USER SCREENSHOTS -->
+<div style="background-color: #f9f8fd; padding: 48px 24px; border-top: 1px solid #edeaf7;">
+  <div class="container">
+    <h2 style="font-size: 24px; font-weight: 700; color: #3d2b6b; border-bottom: 2px solid #e8e3f7; padding-bottom: 10px; margin: 0 0 24px 0;">
+      Easy Configuration in Settings &amp; Users
+    </h2>
+    <div class="row">
+      <div class="col-12 col-md-6 mb-3">
+        <img src="screenshot_1_settings.png" alt="Settings Direct Print" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
+        <p style="margin: 10px 0 0 0; font-size: 13px; color: #5f5a78;">
+          <strong>Settings &rarr; Direct Print:</strong> Set company-wide default mode and pick specific reports for Print Popup, New Tab, or Ask Every Time.
+        </p>
+      </div>
+      <div class="col-12 col-md-6 mb-3">
+        <img src="screenshot_3_user_prefs.png" alt="User Preferences Direct Print" class="img-fluid d-block w-100" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #d9d2ec; display: block;"/>
+        <p style="margin: 10px 0 0 0; font-size: 13px; color: #5f5a78;">
+          <strong>Per-User Control:</strong> Assign a user-specific Direct Print Mode under Preferences (editable only by Direct Print Managers / Admins).
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SUPPORT -->
+<div style="background-color: #ffffff; padding: 40px 24px; border-top: 1px solid #edeaf7; text-align: center;">
+  <div class="container">
+    <h3 style="margin: 0 0 8px 0; font-size: 18px; color: #3d2b6b;">Support &amp; Documentation</h3>
+    <p style="margin: 0; font-size: 14px; color: #5f5a78;">
+      Developed by <strong>Applified Technology Solutions Pvt. Ltd.</strong> &middot;
+      <a href="https://applified.in" style="color: #6c3fa0;">applified.in</a> &middot;
+      Support: <a href="mailto:odoo@applified.in" style="color: #6c3fa0;">odoo@applified.in</a>
+    </p>
+  </div>
+</div>
+
+</body>
+</html>

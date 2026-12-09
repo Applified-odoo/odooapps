@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_direct_print_manager" model="res.groups">
+        <field name="name">Direct Print Manager</field>
+    </record>
+
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_direct_print_manager'))]"/>
+    </record>
+</odoo>
